@@ -17,7 +17,7 @@ permissions:
 name: Check Rust code
 jobs:
   check:
-    uses: msfjarvis/shared-workflows/.github/workflows/test-flakes-project.yml@b5134a111af35dc25439759514b317f5aa236ab9 # main
+    uses: msfjarvis/shared-workflows/.github/workflows/test-flakes-project.yml@ed943fb1508dd5ce8557ab21d1006ad3005814a0 # main
     secrets:
       github-token: ${{ secrets.GITHUB_TOKEN }}
       cachix-token: ${{ secrets.CACHIX_AUTH_TOKEN }}
